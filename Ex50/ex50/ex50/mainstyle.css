@@ -1,0 +1,20 @@
+body{
+    background-color: rgb(204,255,255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-position: center;
+
+}
+header{
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+}
+hr{
+    color: rgb(99,49,0);
+}
+
+ol li{
+    list-style-type: none;
+    padding-left: 0;
+    margin-left: 0;
+}

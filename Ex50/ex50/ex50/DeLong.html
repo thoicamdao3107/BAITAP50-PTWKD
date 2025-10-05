@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thôi Cẩm Đào Ex50</title>
+    <link rel="stylesheet" href="mainstyle.css">
+</head>
+<body class="body">
+    <header>
+        <img src="../ex50/DeLong.jpg" alt="logo">
+    </header>
+    <h2>Travel Expense Report</h2>
+    <hr>
+    <ol>
+        <li>1) First Name: <input type="text">Last Name: <input type="text"></li>
+        <li>2) Social Security Number: <input type="text"></li>
+        <li>3) Departmant: 
+            <select name="department" id="">
+                <option value="Accounting" selected>Accounting</option>
+                <option value="Sales">Sales</option>
+            </select>
+        </li>
+        <li>4) Describe the purpose of your trip.
+            <textarea name="" id="" rows="5" cols="30" ></textarea>
+        </li>
+        <li>5) Itemize your travel expenses</li>
+        <table border="2px">
+            <tr>
+                <td>Date</td>
+                <td>Description</td>
+                <td>Category</td>
+                <td>Amount</td>
+            </tr>
+            <tr>
+                <td><input type="date"></td>
+                <td><input type="text"></td>
+                <td><select name="meal" selected><option value="Meal" selected>Meal</option>
+                </select></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td><input type="date"></td>
+                <td><input type="text"></td>
+                <td><select name="meal" selected><option value="Meal" selected>Meal</option>
+                </select></td>
+                <td><input type="text"></td>
+            </tr>
+                <td><input type="date"></td>
+                <td><input type="text"></td>
+                <td><select name="meal" >
+                    <option value="Meal" selected><option value="Meal" selected>Meal</option>
+                </option>
+                </select></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td><input type="date"></td>
+                <td><input type="text"></td>
+                <td><select name="meal" selected><option value="Meal" selected>Meal</option>
+                </select></td>
+                <td><input type="text"></td>
+            </tr>
+            
+        </table>
+        <li>6) Have you submitted your receipts <input type="radio" name="yn" value="yes">Yes <input type="radio" name="yn" value="no">No</li>
+    </ol>
+    <input type="submit" value="Submit travel expenses" id="">
+    <input type="reset" value="Reset">
+<p>Questions? Contact Debbie Larson in Accounting (ext. 2150).</p>
+</body>
+</html>
